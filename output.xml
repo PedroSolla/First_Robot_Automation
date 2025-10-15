@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-10-14T23:41:19.524664" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Compra" source="C:\Users\Pedro Solla\robot-first-automation\tests\swaglabs\test_compra.robot">
+<test id="s1-t1" name="Acessar site e realizar a compra" line="6">
+<kw name="Abrir Navegador saucedemo" owner="swaglabs_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:19.713004" level="INFO">Opening browser 'Edge' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-14T23:41:19.712807" elapsed="1.545979"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-14T23:41:21.258975" elapsed="0.021849"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:23.281757" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:21.281097" elapsed="2.000831"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:19.712266" elapsed="3.569831"/>
+</kw>
+<kw name="Acessar saucedemo" owner="swaglabs_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:23.283063" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-10-14T23:41:23.282883" elapsed="0.058472"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:25.341840" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:23.341564" elapsed="2.000377"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:23.282533" elapsed="2.059504"/>
+</kw>
+<kw name="Inserir usuario saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:25.342784" level="INFO">Clicking button 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:25.342509" elapsed="0.041944"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:25.384866" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${Username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:25.384643" elapsed="0.037675"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:26.422646" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:25.422489" elapsed="1.000258"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:25.342301" elapsed="1.080534"/>
+</kw>
+<kw name="Inserir password saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:26.423447" level="INFO">Clicking button 'id=password'.</msg>
+<arg>id=password</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:26.423307" elapsed="0.034450"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:26.458164" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${Password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:26.457948" elapsed="0.031146"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:27.490353" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:26.489265" elapsed="1.001194"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:26.423100" elapsed="1.067447"/>
+</kw>
+<kw name="Clicar no botão Login saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:27.491187" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:27.491046" elapsed="0.056657"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:29.548409" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:27.547862" elapsed="2.000651"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:27.490824" elapsed="2.057777"/>
+</kw>
+<kw name="Selecionar produto saucedemo" owner="swaglabs_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:29.549202" level="INFO">Clicking element 'xpath=//*[@data-test='item-1-title-link']'.</msg>
+<arg>xpath=//*[@data-test='item-1-title-link']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:29.549065" elapsed="0.042020"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:30.591659" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:29.591239" elapsed="1.000520"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:29.548865" elapsed="1.042981"/>
+</kw>
+<kw name="Adicionar produto ao carrinho saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:30.592458" level="INFO">Clicking button 'id=add-to-cart'.</msg>
+<arg>id=add-to-cart</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:30.592321" elapsed="0.038570"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:31.631217" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:30.631062" elapsed="1.000253"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:30.592102" elapsed="1.039302"/>
+</kw>
+<kw name="Clicar no botão carrinho saucedemo" owner="swaglabs_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:31.632006" level="INFO">Clicking element 'xpath=//*[@data-test='shopping-cart-link']'.</msg>
+<arg>xpath=//*[@data-test='shopping-cart-link']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:31.631865" elapsed="0.034190"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:32.667140" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:31.666211" elapsed="1.001030"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:31.631662" elapsed="1.035666"/>
+</kw>
+<kw name="Clicar no botão checkout saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:32.667932" level="INFO">Clicking button 'id=checkout'.</msg>
+<arg>id=checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:32.667794" elapsed="0.042676"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:33.710771" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:32.710619" elapsed="1.000251"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:32.667589" elapsed="1.043364"/>
+</kw>
+<kw name="Inserir firts name saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:33.711680" level="INFO">Clicking button 'id=first-name'.</msg>
+<arg>id=first-name</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:33.711517" elapsed="0.035122"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:33.747007" level="INFO">Typing text 'Pedro' into text field 'id=first-name'.</msg>
+<arg>id=first-name</arg>
+<arg>${First Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:33.746799" elapsed="0.029301"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:34.776710" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:33.776251" elapsed="1.000559"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:33.711312" elapsed="1.065583"/>
+</kw>
+<kw name="Inserir Last name saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:34.777500" level="INFO">Clicking button 'id=last-name'.</msg>
+<arg>id=last-name</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:34.777361" elapsed="0.032277"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:34.810024" level="INFO">Typing text 'Nunes' into text field 'id=last-name'.</msg>
+<arg>id=last-name</arg>
+<arg>${Last Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:34.809802" elapsed="0.031101"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:35.842085" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:34.841061" elapsed="1.001139"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:34.777157" elapsed="1.065129"/>
+</kw>
+<kw name="Inserir zip code saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:35.842900" level="INFO">Clicking button 'id=postal-code'.</msg>
+<arg>id=postal-code</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:35.842760" elapsed="0.032140"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:35.875265" level="INFO">Typing text '10001' into text field 'id=postal-code'.</msg>
+<arg>id=postal-code</arg>
+<arg>${Zip Code}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:35.875053" elapsed="0.027820"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:36.903177" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:35.903021" elapsed="1.000261"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:35.842553" elapsed="1.060814"/>
+</kw>
+<kw name="Clicar no botão continue saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:36.903969" level="INFO">Clicking button 'id=continue'.</msg>
+<arg>id=continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:36.903833" elapsed="0.044522"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:37.948925" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:36.948507" elapsed="1.000521"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:36.903628" elapsed="1.045491"/>
+</kw>
+<kw name="Finalizar compra saucedemo" owner="swaglabs_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:37.949768" level="INFO">Clicking button 'id=finish'.</msg>
+<arg>id=finish</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-14T23:41:37.949626" elapsed="0.044699"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-14T23:41:38.995129" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-14T23:41:37.994481" elapsed="1.000750"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:37.949402" elapsed="1.045916"/>
+</kw>
+<kw name="Evidência compra saucedemo" owner="swaglabs_keywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-10-14T23:41:39.086935" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="evidence-purchase.png"&gt;&lt;img src="evidence-purchase.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>evidence-purchase.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-10-14T23:41:38.995788" elapsed="0.091238"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:38.995577" elapsed="0.091529"/>
+</kw>
+<status status="PASS" start="2025-10-14T23:41:19.711739" elapsed="19.375561"/>
+</test>
+<status status="PASS" start="2025-10-14T23:41:19.525678" elapsed="19.562230"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Compra" id="s1" pass="1" fail="0" skip="0">Test Compra</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
